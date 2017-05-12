@@ -4,5 +4,6 @@ In order to satisfy user needs program should:
 3. Account visitors of excursion
 4. Account guides
 5. Schedule time of each guide
-6. Include information about tour 
+6. Include information about tour  
+
 System is made for managers of tour companies responsible for organizing tours.
