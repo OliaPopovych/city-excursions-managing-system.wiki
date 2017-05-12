@@ -1,1 +1,0 @@
-[<FirstPageName>](https://github.com/OliaPopovych/city-excursions-managing-system/wiki/<Idea Of The Project>
