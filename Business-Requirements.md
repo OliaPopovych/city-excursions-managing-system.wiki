@@ -1,4 +1,4 @@
-System is made for managers of tour companies responsible for organizing tours.
+System is made for managers of tour companies responsible for organizing tours. 
 In order to satisfy user needs program should: 
 1. Make tours schedules
 2. Plan sightseeing tour
