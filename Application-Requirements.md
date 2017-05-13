@@ -1,6 +1,6 @@
 **Functional Requirements**  
 Application should support next functions:  
-[[images/wiki1.png]]
+[[images/wiki1.png]]  
 **User interface requirements**  
 Navigation through main window will be separated in four different sections: 
 * Schedule section that include a schedule of excursions with ability to ad and delete them
