@@ -1,1 +1,1 @@
-[[images/Diag.jpg]]
+[[images/Diag.JPG]]  
