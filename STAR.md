@@ -1,4 +1,5 @@
 **1. Task:** Create an easy to maintain application 
+
 **Solution:** Implementing layered architecture
 **2. Task:** Support user friendly interface
 **Solution:** UI without unnecessary features but still with understandable principle of use
